@@ -291,7 +291,7 @@ deploy-crds:
 	$(KUBECTL) apply -f https://raw.githubusercontent.com/projectsveltos/libsveltos/$(TAG)/manifests/apiextensions.k8s.io_v1_customresourcedefinition_configurationbundles.lib.projectsveltos.io.yaml
 	$(KUBECTL) apply -f https://raw.githubusercontent.com/projectsveltos/libsveltos/$(TAG)/manifests/apiextensions.k8s.io_v1_customresourcedefinition_sveltoslicenses.lib.projectsveltos.io.yaml
 	@echo 'Install ClusterProfile CRD from cluster-inventory-api'
-	$(KUBECTL) apply -f https://raw.githubusercontent.com/kubernetes-sigs/cluster-inventory-api/main/config/crd/bases/multicluster.x-k8s.io_clusterprofiles.yaml
+	$(KUBECTL) apply -f https://raw.githubusercontent.com/kubernetes-sigs/cluster-inventory-api/v0.2.0/config/crd/bases/multicluster.x-k8s.io_clusterprofiles.yaml
 
 deploy-projectsveltos: $(KUSTOMIZE)
 	@echo 'Load clusterinventory-controller image into cluster'
